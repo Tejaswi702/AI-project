@@ -1,0 +1,7 @@
+If they ask:
+
+"Why is the description the same?"
+
+You can simply say:
+
+"For dynamically created records, the application currently uses a generic description to indicate that the process was dynamically ingested. The actual process name and its relationship with the industry are stored as structured data."
